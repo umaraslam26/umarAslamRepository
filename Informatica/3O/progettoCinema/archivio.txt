@@ -1,0 +1,5 @@
+Oppenheimer |Persone: 1|Costo biglietto: 7|Spesa totale: 7|Ora: 16:37|Sala: 15
+Casino Royale |Persone: 1|Costo biglietto: 11|Spesa totale: 11|Ora: 14:45|Sala: 11
+Star Wars: Una Nuova Speranza |Persone: 2|Costo biglietto: 6|Spesa totale: 24|Ora: 16:56|Sala: 14
+Star Wars: Una Nuova Speranza |Persone: 2|Costo biglietto: 10|Spesa totale: 20|Ora: 22:06|Sala: 30
+Skyfall |Persone: 3|Costo biglietto: 6|Spesa totale: 30|Ora: 20:06|Sala: 20
